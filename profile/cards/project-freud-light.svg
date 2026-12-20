@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="252" viewBox="0 0 630 252" role="img" aria-label="Freud — A mental health AI assistant with interactive assessments, personalized recommendations, and support resources.">
+<title>Freud — A mental health AI assistant with interactive assessments, personalized recommendations, and support resources.</title>
+
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAAN8ABAAAAAABuAAAAMiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAVBEICoJ8gk8LEAABNgIkAxAEIAWEJgcgDAcbjwURlZu7yX4e2Ma0BxteiBoyYvEkLZs3AQqya23zzj854+H5/fH92ufegZ2cqEan10dSmixGiNH+/+fX3DuGmDWxmerJn9jZH3iirdPaGiGLJZBDdtGEVPU/gL/5/7mmnt2J1scrsTM+6tjaCmhvHGUTGUHRwDJEG3Q6wrnO7ybP5bM0XGoof/LkJC3NLVASEEIhgTA4xdWcJ7p7QimYlsP/woJsrLH07upJ3IdFQKblaejYaYVIy3MVQD8zO0aDIp0BEsWwMPzNvl0B7FXXpOzvf3fI/sZlXYg9zz9JjdMj1FVICEUlVJTQUJrSaGICBRPJLlFGqCiXCSnKgkCCKJxOk4YCpPcgIUNFmUBFuc5ASUUlubp6QgSD/0VdPTHNe+aU3dZbW+B5QvyvMqAIKJ3POgPYAsgBIUlCULxK6erFK5efK1RKSeF6adDwHhHz7s+tuAvNN5gokReP4i3m3smsuE3EvFuzy2+AuTfJ5fcARZfeKdk3zK24vFfizp0Rrn5IiUIllOgsklF8ZqetMpGVSKh7O53qTuzRuYn93lpOlErhb7EEw9dex03gk65oyDmqlc3fPuvR9IL9Ubd6ha2OzKcctu4tk2VVwzZD4LI9G2pdzT7sEiUqetz16gR08sTwoD03dR4Xej6k1lyH+pJG86zf+A+jG9+0jqJ5fxORPOqRpy912rZkcr86BxctuMUo85xW62RSnzr9nEH3GAACqV3erv7fnjFl2n8rKslewuNb+7bD40c3Pv9qr04aIXktFJZA8ElRGrrAXm4YCIgfaSgUxHg+qSIIBIpYp6jDCqPzZRJKWC4TeTGc9qJAqOkMJEWdhkw7iyHX2FgopLqeVGEN1acFJVWGwoo6DWWUVPw3Kqs4+qNYPaQ+P4zU1ULLQloamrAABHMQkFr6RGGsPtYVB1YXIwMRiFpYfccUrinIyTfDY4sem2rkjAIcjAd11bt8sxOLc094RbnMlYXCsdSAoH4u3CZGwGpDaNgxuwGsiSVA7qlkAePomwykpBpasKYByjUaq0dqB5W+WDkjweL+RxRAqD0e/y/an68CAA==') format('woff2');}
+  .pIn { animation: pSlide 12s cubic-bezier(0.22,1,0.36,1) infinite backwards; }
+  @keyframes pSlide {
+    0% { opacity: 0; transform: translateY(7px); }
+    8%, 84% { opacity: 1; transform: translateY(0); }
+    93%, 100% { opacity: 0; transform: translateY(5px); }
+  }
+  .pBar { transform-box: fill-box; transform-origin: center; animation: barPop 12s ease-out infinite backwards; }
+  @keyframes barPop {
+    0% { opacity: 0; transform: scale(0.3); }
+    7%, 84% { opacity: 1; transform: scale(1); }
+    93%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+    <rect x="0.75" y="0.75" width="628.5" height="250.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+    <g aria-hidden="true"><rect class="pBar" x="34" y="11" width="7" height="3.5" rx="1.5" fill="#F7C6BF" style="animation-delay:0.56s"/><rect class="pBar" x="45" y="11" width="7" height="3.5" rx="1.5" fill="#F08A80" style="animation-delay:0.62s"/><rect class="pBar" x="56" y="11" width="7" height="3.5" rx="1.5" fill="#E1141A" style="animation-delay:0.68s"/><rect class="pBar" x="67" y="11" width="7" height="3.5" rx="1.5" fill="#9A0B10" style="animation-delay:0.74s"/></g>
+    <g class="pIn" style="animation-delay:0.56s">
+      <g transform="translate(34, 30) scale(0.7917)"><g fill="none" stroke="#E1141A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5V4.5z"/>
+    <path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H19v4.5H7.5A2.5 2.5 0 0 1 5 19.5z"/>
+  </g></g>
+      <text x="61" y="45" font-size="17.5" font-weight="700" fill="#1E0B0C">Freud</text>
+      
+      <g transform="translate(578, 29) scale(0.7500)"><g fill="none" stroke="#7A5E5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17L17 7"/>
+    <path d="M9 7h8v8"/>
+  </g></g>
+      <line x1="34" y1="62" x2="596" y2="62" stroke="#EAD3CC" stroke-width="1"/>
+      <text x="34" y="88" font-size="13.5" font-weight="400" fill="#7A5E5A">A mental health AI assistant with interactive assessments,</text>
+    <text x="34" y="112" font-size="13.5" font-weight="400" fill="#7A5E5A">personalized recommendations, and support resources.</text>
+      <line x1="34" y1="184" x2="596" y2="184" stroke="#EAD3CC" stroke-width="1"/>
+      <circle cx="40" cy="210" r="5.5" fill="#DA5B0B"/>
+      <text x="53" y="214" font-size="12.5" font-weight="400" fill="#1E0B0C">Jupyter Notebook</text>
+    </g>
+    <g class="pBar" style="animation-delay:0.81s">
+        <rect x="434" y="198" width="34" height="24" rx="12" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="451" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#1E0B0C">AI</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.89s">
+        <rect x="476" y="198" width="63" height="24" rx="12" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="507.5" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#1E0B0C">Python</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.97s">
+        <rect x="547" y="198" width="49" height="24" rx="12" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+        <text x="571.5" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#1E0B0C">Dart</text>
+      </g>
+  
+</svg>

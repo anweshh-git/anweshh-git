@@ -34,6 +34,10 @@
 </p>
 
 <p align="center">
+<a href="https://github.com/anweshh-git/Freud"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-freud-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-freud-light.svg"><img alt="Freud: A mental health AI assistant with interactive assessments, personalized recommendations, and support resources." src="profile/cards/project-freud-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
 <a href="https://instagram.com/anwesh.jk"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img alt="Instagram" src="profile/cards/link-instagram-light.svg" width="23%"></picture></a>
 <a href="https://github.com/anweshh-git"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-github-light.svg"><img alt="GitHub" src="profile/cards/link-github-light.svg" width="23%"></picture></a>
 <a href="https://www.linkedin.com/in/anwesh-humagain-307016330"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-linkedin-light.svg"><img alt="LinkedIn" src="profile/cards/link-linkedin-light.svg" width="23%"></picture></a>

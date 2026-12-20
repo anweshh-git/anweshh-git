@@ -77,6 +77,13 @@
       "description": "The official website of PNA, built as a single-page app on Vercel with serverless API functions.",
       "language": "JavaScript",
       "tags": ["SPA", "Vercel", "Serverless"]
+    },
+    {
+      "name": "Freud",
+      "url": "https://github.com/anweshh-git/Freud",
+      "description": "A mental health AI assistant with interactive assessments, personalized recommendations, and support resources.",
+      "language": "Jupyter Notebook",
+      "tags": ["AI", "Python", "Dart"]
     }
   ],
   "links": [
