@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="252" viewBox="0 0 630 252" role="img" aria-label="flores-en-ne-translation-retrieval — Tests whether multilingual embedding models can retrieve the correct Nepali translation of an English sentence, using FLORES+.">
+<title>flores-en-ne-translation-retrieval — Tests whether multilingual embedding models can retrieve the correct Nepali translation of an English sentence, using FLORES+.</title>
+
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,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') format('woff2');}
+  .pIn { animation: pSlide 12s cubic-bezier(0.22,1,0.36,1) infinite backwards; }
+  @keyframes pSlide {
+    0% { opacity: 0; transform: translateY(7px); }
+    8%, 84% { opacity: 1; transform: translateY(0); }
+    93%, 100% { opacity: 0; transform: translateY(5px); }
+  }
+  .pBar { transform-box: fill-box; transform-origin: center; animation: barPop 12s ease-out infinite backwards; }
+  @keyframes barPop {
+    0% { opacity: 0; transform: scale(0.3); }
+    7%, 84% { opacity: 1; transform: scale(1); }
+    93%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+    <rect x="0.75" y="0.75" width="628.5" height="250.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <g aria-hidden="true"><rect class="pBar" x="34" y="11" width="7" height="3.5" rx="1.5" fill="#5A0D12" style="animation-delay:0.14s"/><rect class="pBar" x="45" y="11" width="7" height="3.5" rx="1.5" fill="#9A1218" style="animation-delay:0.20s"/><rect class="pBar" x="56" y="11" width="7" height="3.5" rx="1.5" fill="#E1141A" style="animation-delay:0.26s"/><rect class="pBar" x="67" y="11" width="7" height="3.5" rx="1.5" fill="#FF5A5E" style="animation-delay:0.32s"/></g>
+    <g class="pIn" style="animation-delay:0.14s">
+      <g transform="translate(34, 30) scale(0.7917)"><g fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5V4.5z"/>
+    <path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H19v4.5H7.5A2.5 2.5 0 0 1 5 19.5z"/>
+  </g></g>
+      <text x="61" y="45" font-size="15.5" font-weight="700" fill="#FBF3EC">flores-en-ne-translation-retrieval</text>
+      
+      <g transform="translate(578, 29) scale(0.7500)"><g fill="none" stroke="#A98F8B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17L17 7"/>
+    <path d="M9 7h8v8"/>
+  </g></g>
+      <line x1="34" y1="62" x2="596" y2="62" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="34" y="88" font-size="13.5" font-weight="400" fill="#A98F8B">Tests whether multilingual embedding models can retrieve the</text>
+    <text x="34" y="112" font-size="13.5" font-weight="400" fill="#A98F8B">correct Nepali translation of an English sentence, using</text>
+    <text x="34" y="136" font-size="13.5" font-weight="400" fill="#A98F8B">FLORES+.</text>
+      <line x1="34" y1="184" x2="596" y2="184" stroke="#2E1A1C" stroke-width="1"/>
+      <circle cx="40" cy="210" r="5.5" fill="#DA5B0B"/>
+      <text x="53" y="214" font-size="12.5" font-weight="400" fill="#FBF3EC">Jupyter Notebook</text>
+    </g>
+    <g class="pBar" style="animation-delay:0.39s">
+        <rect x="383" y="198" width="42" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="404" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">NLP</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.47s">
+        <rect x="433" y="198" width="92" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="479" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">embeddings</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.55s">
+        <rect x="533" y="198" width="63" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="564.5" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">Nepali</text>
+      </g>
+  
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="252" viewBox="0 0 630 252" role="img" aria-label="pna (private) — The official website of PNA, built as a single-page app on Vercel with serverless API functions.">
+<title>pna (private) — The official website of PNA, built as a single-page app on Vercel with serverless API functions.</title>
+
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url('data:font/woff2;base64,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') format('woff2');}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url('data:font/woff2;base64,d09GMgABAAAAAAM8ABAAAAAABnAAAALiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoIgghULDAABNgIkAwwEIAWEJgcgDAcbQwXIrgZs1xohzrWIaEsnY82TxThs/HN7vfIjVHKC+LFvs+/LiQlmTSW5JtGIpzvikSDiiUYS/SHiFs2bHanb2dtG7S30JMBjeLSP9tltc7T/y/wb9wwND7UG+CeHnZOU+Qc308Yi6DCXfFlh6bAskLYFFPnYYFHAY+l64hd8AHjt1uMoIkavXBQzSXKfitCcRKAcEEISQqBUO5aNuZFUCfZl4T8g9lASm+TTy90EXsApKGXZtGazIEca6BaA+ak/NoEhZgIkSgAC/qB5swGc1W2Z+fNvMn9C1Q0bZ948IQ1Nz9FtRwjFEuptYrDN/ZMp3sCOPcRso0qoty0jpKgGCCSIfCqQ1gCkLyAhg3pbAvW2TQRKFUuSboSF5X/w/u5sRQB6COEKVSAHSpHDZuAQAFlAEhIdZY3Npyu/H0f/k7Ky6L9dOnCz+fDJk7Ijj6TSKB3V96qfJxGlAwV9t8pyZcom9hMt039/ZdyVViKGy1T5YWl7HCNKV0LzyIMIvk99976UrCTqqTxdHXyNG+5Sy4uZp/2Fj83uCA8r68fetcNdj/Lb5oBZGfwY+kIkTUF66BMpYIUyyXC+RzfJ15bBrNVETTVIXXh+iGT9vc6lxcFt73emqpM32kLjKYN/HZnDxzff6Kqmb1frtDXjN2sAIJDGZ4+db3rTPZv6e38r8w5e3D93HF48v/vjdKX1Wx+EvASCP1DTGsL8IgU2oC3SGmiwSUurn8o5qthFedpAGQllBmREtgQFbx1Cu39IihUgY7x3yBqqBzmtImzeYAJOUK4R8ooVoEq50t+o2iGWQeYIC3EYYYY0UDVCmpjCEkawAAaBtLCShiwgagHIzFDFCGOFhCzwGGgY6Ok3FV6meZKaOaeEAOdFwaKfdwchS4+YKDaPga7pPKUJGcV5cEwOA6GMDGA8fmvYFMLYt5KZwrClFQctrQkSNrXWpzGAzGlrUm1EU24L+P2PAQjOq+Ft2QEA') format('woff2');}
+  .pIn { animation: pSlide 12s cubic-bezier(0.22,1,0.36,1) infinite backwards; }
+  @keyframes pSlide {
+    0% { opacity: 0; transform: translateY(7px); }
+    8%, 84% { opacity: 1; transform: translateY(0); }
+    93%, 100% { opacity: 0; transform: translateY(5px); }
+  }
+  .pBar { transform-box: fill-box; transform-origin: center; animation: barPop 12s ease-out infinite backwards; }
+  @keyframes barPop {
+    0% { opacity: 0; transform: scale(0.3); }
+    7%, 84% { opacity: 1; transform: scale(1); }
+    93%, 100% { opacity: 0; transform: scale(0.3); }
+  }
+  
+text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+    <rect x="0.75" y="0.75" width="628.5" height="250.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+    <g aria-hidden="true"><rect class="pBar" x="34" y="11" width="7" height="3.5" rx="1.5" fill="#5A0D12" style="animation-delay:0.42s"/><rect class="pBar" x="45" y="11" width="7" height="3.5" rx="1.5" fill="#9A1218" style="animation-delay:0.48s"/><rect class="pBar" x="56" y="11" width="7" height="3.5" rx="1.5" fill="#E1141A" style="animation-delay:0.54s"/><rect class="pBar" x="67" y="11" width="7" height="3.5" rx="1.5" fill="#FF5A5E" style="animation-delay:0.60s"/></g>
+    <g class="pIn" style="animation-delay:0.42s">
+      <g transform="translate(34, 30) scale(0.7917)"><g fill="none" stroke="#FF5A5E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 4.5A2.5 2.5 0 0 1 7.5 2H19v16H7.5A2.5 2.5 0 0 0 5 20.5V4.5z"/>
+    <path d="M5 19.5A2.5 2.5 0 0 1 7.5 17H19v4.5H7.5A2.5 2.5 0 0 1 5 19.5z"/>
+  </g></g>
+      <text x="61" y="45" font-size="17.5" font-weight="700" fill="#FBF3EC">pna</text>
+      <g transform="translate(490, 28)">
+        <rect width="78" height="22" rx="11" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <g transform="translate(9, 4.5) scale(0.5417)"><g fill="none" stroke="#FF5A5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="5" y="11" width="14" height="10" rx="2.5"/>
+    <path d="M8 11V7.5a4 4 0 0 1 8 0V11"/>
+  </g></g>
+        <text x="27" y="14.5" font-size="10.5" font-weight="400" fill="#A98F8B">Private</text>
+      </g>
+      <g transform="translate(578, 29) scale(0.7500)"><g fill="none" stroke="#A98F8B" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 17L17 7"/>
+    <path d="M9 7h8v8"/>
+  </g></g>
+      <line x1="34" y1="62" x2="596" y2="62" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="34" y="88" font-size="13.5" font-weight="400" fill="#A98F8B">The official website of PNA, built as a single-page app on</text>
+    <text x="34" y="112" font-size="13.5" font-weight="400" fill="#A98F8B">Vercel with serverless API functions.</text>
+      <line x1="34" y1="184" x2="596" y2="184" stroke="#2E1A1C" stroke-width="1"/>
+      <circle cx="40" cy="210" r="5.5" fill="#F1E05A"/>
+      <text x="53" y="214" font-size="12.5" font-weight="400" fill="#FBF3EC">JavaScript</text>
+    </g>
+    <g class="pBar" style="animation-delay:0.67s">
+        <rect x="383" y="198" width="42" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="404" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">SPA</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.75s">
+        <rect x="433" y="198" width="63" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="464.5" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">Vercel</text>
+      </g>
+    <g class="pBar" style="animation-delay:0.83s">
+        <rect x="504" y="198" width="92" height="24" rx="12" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="550" y="214" text-anchor="middle" font-size="11" font-weight="400" fill="#FBF3EC">Serverless</text>
+      </g>
+  
+</svg>
