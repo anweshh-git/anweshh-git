@@ -1,0 +1,133 @@
+{
+  "username": "anweshh-git",
+  "name": "ANWESH",
+  "role": "Computer engineering student building web apps and local-first AI tools",
+  "location": "Kathmandu, Nepal",
+  "photo": "profile/avatar.jpeg",
+  "photoCrop": {
+    "left": 405,
+    "top": 250,
+    "width": 560,
+    "height": 560
+  },
+  "photoBackgroundThreshold": 40,
+  "photoGamma": 0.88,
+  "about": [
+    {
+      "date": "today",
+      "message": "building this animated GitHub profile README"
+    },
+    {
+      "date": "this week",
+      "message": "comparing e5-small and LaBSE for English-to-Nepali sentence retrieval"
+    },
+    {
+      "date": "this month",
+      "message": "shipped paste-and-search, a private local Q&A app on Next.js and Ollama"
+    },
+    {
+      "date": "2025",
+      "message": "pushed my first repo, Bus-management"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "JavaScript",
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Firebase",
+    "Vercel",
+    "Ollama",
+    "Python",
+    "Jupyter",
+    "C",
+    "Git",
+    "GitHub",
+    "Kaggle"
+  ],
+  "projects": [
+    {
+      "name": "paste-and-search",
+      "url": "https://github.com/anweshh-git/paste-and-search",
+      "description": "Paste text, ask questions, and get answers grounded only in what you pasted, using a local model with no API key.",
+      "language": "TypeScript",
+      "tags": ["RAG", "Ollama", "Next.js"]
+    },
+    {
+      "name": "flores-en-ne-translation-retrieval",
+      "url": "https://github.com/anweshh-git/flores-en-ne-translation-retrieval",
+      "description": "Tests whether multilingual embedding models can retrieve the correct Nepali translation of an English sentence, using FLORES+.",
+      "language": "Jupyter Notebook",
+      "tags": ["NLP", "embeddings", "Nepali"]
+    },
+    {
+      "name": "sthaankhoj",
+      "url": "https://github.com/anweshh-git/sthaankhoj",
+      "private": true,
+      "description": "A room-hunting platform for students and landlords near Kathmandu University, with an AI chatbot, English and Nepali support, fraud detection and an interactive room map.",
+      "language": "JavaScript",
+      "tags": ["React", "Firebase", "Chatbot"]
+    },
+    {
+      "name": "pna",
+      "url": "https://github.com/anweshh-git/pna",
+      "private": true,
+      "description": "The official website of PNA, built as a single-page app on Vercel with serverless API functions.",
+      "language": "JavaScript",
+      "tags": ["SPA", "Vercel", "Serverless"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/anwesh.jk",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/anweshh-git",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/anwesh-humagain-307016330",
+      "icon": "linkedin"
+    },
+    {
+      "label": "email",
+      "url": "mailto:anweshhumagain107@gmail.com",
+      "icon": "email"
+    }
+  ],
+  "languageColors": {
+    "TypeScript": "#3178C6",
+    "JavaScript": "#F1E05A",
+    "Jupyter Notebook": "#DA5B0B",
+    "Python": "#3572A5",
+    "C": "#555555",
+    "C++": "#F34B7D",
+    "HTML": "#E34C26",
+    "CSS": "#663399",
+    "Shell": "#89E051"
+  },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F8CEC8", "#F4A49B", "#EE7268", "#E1141A", "#BA0E14", "#7C080C"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#4A0C10", "#731016", "#A01319", "#CC1319", "#EB383D", "#FF6E72"]
+    }
+  }
+}

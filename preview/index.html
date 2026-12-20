@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>anweshh-git — Profile README Preview</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --ui-bg: #f3ece7;
+      --ui-surface: #ffffff;
+      --ui-border: #e1cec6;
+      --ui-text: #1e0b0c;
+      --ui-muted: #7a5e5a;
+      --accent: #e1141a;
+      --gh-light: #ffffff;
+      --gh-light-border: #d0d7de;
+      --gh-dark: #0d1117;
+      --gh-dark-border: #30363d;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ui-bg: #0b0607;
+        --ui-surface: #140a0b;
+        --ui-border: #2e1a1c;
+        --ui-text: #fbf3ec;
+        --ui-muted: #a98f8b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--ui-bg);
+      color: var(--ui-text);
+      padding: 24px 20px 64px;
+    }
+    header {
+      max-width: 1840px;
+      margin: 0 auto 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 18px;
+      background: var(--ui-surface);
+      border: 1px solid var(--ui-border);
+      border-radius: 14px;
+    }
+    .title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent);
+      display: inline-block;
+    }
+    .meta {
+      color: var(--ui-muted);
+      font-size: 12px;
+    }
+    .controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    button {
+      font-family: inherit;
+      font-size: 12px;
+      padding: 7px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--ui-border);
+      background: transparent;
+      color: var(--ui-text);
+      cursor: pointer;
+    }
+    button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+      font-weight: 700;
+    }
+    .grid {
+      max-width: 1840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+    .grid.single {
+      grid-template-columns: minmax(0, 896px);
+      justify-content: center;
+    }
+    .pane {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--gh-light-border);
+      background: var(--gh-light);
+      color: #1f2328;
+    }
+    .pane.dark {
+      border-color: var(--gh-dark-border);
+      background: var(--gh-dark);
+      color: #e6edf3;
+    }
+    .pane-bar {
+      padding: 10px 16px;
+      font-size: 12px;
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--gh-light-border);
+      background: #f6f8fa;
+    }
+    .pane.dark .pane-bar {
+      border-bottom-color: var(--gh-dark-border);
+      background: #161b22;
+    }
+    .readme {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 28px 24px;
+    }
+    .row {
+      text-align: center;
+      margin-bottom: 10px;
+      line-height: 0;
+      font-size: 0;
+    }
+    .row:last-child { margin-bottom: 0; }
+    .row img {
+      vertical-align: middle;
+      display: inline-block;
+      height: auto;
+    }
+    .row a {
+      text-decoration: none;
+      display: inline;
+    }
+    .row.pair img {
+      margin: 0 0.5%;
+    }
+    .row.links img {
+      margin: 0 0.7%;
+    }
+    @media (max-width: 1120px) {
+      .grid { grid-template-columns: minmax(0, 896px); justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <div class="title"><span class="dot"></span> anweshh-git/README.md — local preview</div>
+      <div class="meta">GitHub README width (max 896px) · loaded as &lt;img&gt; tags just like GitHub · loops every 11–13s</div>
+    </div>
+    <div class="controls">
+      <button id="btn-both" class="active" type="button">Side by side</button>
+      <button id="btn-light" type="button">Light only</button>
+      <button id="btn-dark" type="button">Dark only</button>
+      <button id="btn-reload" type="button">Restart animations</button>
+    </div>
+  </header>
+
+  <main id="grid" class="grid">
+    <section id="pane-light" class="pane light">
+      <div class="pane-bar"><span><strong>anweshh-git</strong> / README.md</span><span>Light mode (#FFFFFF)</span></div>
+      <div class="readme" data-mode="light"></div>
+    </section>
+    <section id="pane-dark" class="pane dark">
+      <div class="pane-bar"><span><strong>anweshh-git</strong> / README.md</span><span>Dark mode (#0D1117)</span></div>
+      <div class="readme" data-mode="dark"></div>
+    </section>
+  </main>
+
+  <script>
+    const cacheBust = () => `?t=${Date.now()}`;
+    function renderInto(container, mode) {
+      const q = cacheBust();
+      const src = (name) => `../profile/cards/${name}-${mode}.svg${q}`;
+      container.innerHTML = `
+        <div class="row"><img src="${src('header')}" alt="Header" width="100%"></div>
+        <div class="row"><img src="${src('about')}" alt="About git log graph" width="100%"></div>
+        <div class="row"><img src="${src('stack')}" alt="Tech stack" width="100%"></div>
+        <div class="row pair">
+          <img src="${src('stats')}" alt="GitHub stats" width="49%">
+          <img src="${src('languages')}" alt="Languages" width="49%">
+        </div>
+        <div class="row"><img src="${src('streak')}" alt="Contribution streak" width="100%"></div>
+        <div class="row"><img src="${src('projects-header')}" alt="Projects heading" width="100%"></div>
+        <div class="row pair">
+          <a href="https://github.com/anweshh-git/paste-and-search" target="_blank" rel="noreferrer"><img src="${src('project-paste-and-search')}" alt="paste-and-search" width="49%"></a>
+          <a href="https://github.com/anweshh-git/flores-en-ne-translation-retrieval" target="_blank" rel="noreferrer"><img src="${src('project-flores-en-ne-translation-retrieval')}" alt="flores-en-ne-translation-retrieval" width="49%"></a>
+        </div>
+        <div class="row pair">
+          <a href="https://github.com/anweshh-git/sthaankhoj" target="_blank" rel="noreferrer"><img src="${src('project-sthaankhoj')}" alt="sthaankhoj" width="49%"></a>
+          <a href="https://github.com/anweshh-git/pna" target="_blank" rel="noreferrer"><img src="${src('project-pna')}" alt="pna" width="49%"></a>
+        </div>
+        <div class="row links">
+          <a href="https://instagram.com/anwesh.jk" target="_blank" rel="noreferrer"><img src="${src('link-instagram')}" alt="Instagram" width="23%"></a>
+          <a href="https://github.com/anweshh-git" target="_blank" rel="noreferrer"><img src="${src('link-github')}" alt="GitHub" width="23%"></a>
+          <a href="https://www.linkedin.com/in/anwesh-humagain-307016330" target="_blank" rel="noreferrer"><img src="${src('link-linkedin')}" alt="LinkedIn" width="23%"></a>
+          <a href="mailto:anweshhumagain107@gmail.com"><img src="${src('link-email')}" alt="email" width="23%"></a>
+        </div>
+        <div class="row"><img src="${src('footer')}" alt="git push origin main — Everything up-to-date" width="100%"></div>
+      `;
+    }
+
+    const containers = [...document.querySelectorAll('.readme')];
+    const mountAll = () => containers.forEach((el) => renderInto(el, el.dataset.mode));
+    mountAll();
+
+    const grid = document.getElementById('grid');
+    const lightPane = document.getElementById('pane-light');
+    const darkPane = document.getElementById('pane-dark');
+    const buttons = {
+      both: document.getElementById('btn-both'),
+      light: document.getElementById('btn-light'),
+      dark: document.getElementById('btn-dark'),
+    };
+
+    function setView(view) {
+      Object.entries(buttons).forEach(([k, btn]) => btn.classList.toggle('active', k === view));
+      grid.classList.toggle('single', view !== 'both');
+      lightPane.style.display = view === 'dark' ? 'none' : '';
+      darkPane.style.display = view === 'light' ? 'none' : '';
+    }
+    buttons.both.onclick = () => setView('both');
+    buttons.light.onclick = () => setView('light');
+    buttons.dark.onclick = () => setView('dark');
+    document.getElementById('btn-reload').onclick = mountAll;
+  </script>
+</body>
+</html>
